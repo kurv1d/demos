@@ -577,9 +577,16 @@ if (window.gsap && window.ScrollTrigger && !reduced) {
   gsap.registerPlugin(ScrollTrigger);
   if (lenis) { lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0); }
 
-  // Hero: літери «Райдуга» вилітають знизу одна за одною
-  gsap.from('#heroTitle .ch', { yPercent: 110, opacity: 0, duration: 1.1, ease: 'expo.out', stagger: .06, delay: .15 });
-  gsap.from('.hero-sub, .hero-cta, .badge', { y: 30, opacity: 0, duration: .9, ease: 'power3.out', stagger: .1, delay: .5 });
+  // Hero: літери «Райдуга» вилітають знизу одна за одною.
+  // Чекаємо, поки підвантажиться шрифт (макс. 2.5 с), інакше на телефоні анімація
+  // програється ще системним шрифтом і її не видно — лише «стрибок» шрифту.
+  gsap.set('#heroTitle .ch, .hero-sub, .hero-cta, .badge', { opacity: 0 });
+  const fontsOrTimeout = Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]);
+  fontsOrTimeout.then(() => {
+    gsap.fromTo('#heroTitle .ch', { yPercent: 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1.1, ease: 'expo.out', stagger: .06 });
+    gsap.fromTo('.hero-sub, .hero-cta, .badge', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .9, ease: 'power3.out', stagger: .1, delay: .35 });
+    window.dispatchEvent(new Event('hero-intro')); // сигнал для анімації товщини літер
+  });
   // Hero-контент трохи відпливає вгору при скролі (паралакс)
   gsap.to('.hero-in', { yPercent: -18, opacity: .2, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
 
@@ -623,10 +630,12 @@ if (VF && !reduced && window.gsap) {
   const chars = $$('#heroTitle .ch');
   let ready = false;
   // На старті літери «набирають вагу» від тонких до звичайних
-  document.fonts.ready.then(() => {
-    gsap.fromTo(chars, { fontWeight: wMin }, { fontWeight: wBase, duration: 1.6, ease: 'power3.out', stagger: .07, delay: .2,
+  // Стартує разом із вильотом літер (подія hero-intro), тому видно обидва ефекти одночасно
+  gsap.set(chars, { fontWeight: wMin });
+  addEventListener('hero-intro', () => {
+    gsap.to(chars, { fontWeight: wBase, duration: 1.8, ease: 'power2.inOut', stagger: .07, delay: .3,
       onComplete: () => { ready = true; } });
-  });
+  }, { once: true });
   // C: літери з м'яких і округлих стають гострими, поки скролиш hero
   if (FONT_PRESETS[FONT_KEY].sharp && window.ScrollTrigger) {
     gsap.fromTo(chars, { fontVariationSettings: "'SHRP' 0, 'CRSV' 1" }, { fontVariationSettings: "'SHRP' 100, 'CRSV' 0", ease: 'none',
