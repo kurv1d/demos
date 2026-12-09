@@ -164,7 +164,8 @@ section{position:relative}
 .readout b{display:block;font:900 clamp(44px,6vw,76px)/1 var(--display);font-variant-numeric:tabular-nums}
 .readout small{color:var(--muted);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
 .stats{display:grid;gap:14px;margin-top:34px}
-.stat{display:flex;align-items:baseline;gap:18px;padding:18px 22px;border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);
+/* Цифра над підписом (а не поруч) — щоб довгі значення типу «Будь-які» не налазили на текст */
+.stat{display:flex;flex-direction:column;gap:8px;padding:18px 22px;border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);
   transition:opacity .5s,transform .5s,border-color .5s}
 .js .stat{opacity:.25;transform:translateX(20px)}
 .js .stat.on{opacity:1;transform:none;border-color:rgba(255,90,31,.5)}
