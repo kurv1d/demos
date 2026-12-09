@@ -77,12 +77,14 @@ section{position:relative}
 #wheel{position:absolute;inset:0;width:100%;height:100%}
 /* Фото СТО на фоні: знебарвлене й затемнене, щоб текст і колесо читались */
 .hero-bg{position:absolute;inset:0;overflow:hidden}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:grayscale(.55) brightness(.42) contrast(1.15);transform:scale(1.08);will-change:transform}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:grayscale(.35) brightness(.62) contrast(1.1);transform:scale(1.08);will-change:transform}
 .hero-bg::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(12,13,15,.92) 0%,rgba(12,13,15,.6) 45%,rgba(12,13,15,.25) 100%),
-             radial-gradient(55% 60% at 75% 45%,rgba(255,90,31,.22),transparent 70%),
-             linear-gradient(transparent 60%,var(--bg) 100%)}
-@media (max-width:760px){.hero-bg::after{background:linear-gradient(rgba(12,13,15,.35) 0%,rgba(12,13,15,.7) 40%,var(--bg) 92%),radial-gradient(70% 40% at 50% 22%,rgba(255,90,31,.25),transparent 70%)}}
+  background:linear-gradient(90deg,rgba(12,13,15,.85) 0%,rgba(12,13,15,.45) 42%,rgba(12,13,15,.05) 100%),
+             radial-gradient(55% 60% at 75% 45%,rgba(255,90,31,.2),transparent 70%),
+             linear-gradient(transparent 70%,var(--bg) 100%)}
+/* Телефон: зверху фото майже чисте (там колесо), донизу темніє під текст */
+@media (max-width:760px){.hero-bg::after{background:linear-gradient(rgba(12,13,15,.1) 0%,rgba(12,13,15,.25) 30%,rgba(12,13,15,.85) 55%,var(--bg) 90%),radial-gradient(70% 35% at 50% 22%,rgba(255,90,31,.18),transparent 70%)}
+  .hero-bg img{height:60%;object-position:55% 50%}}
 .hero-fallback{display:none;position:absolute;right:6vw;top:50%;width:min(46vw,560px);aspect-ratio:1;transform:translateY(-50%)}
 .nogl .hero-fallback{display:block}
 .nogl #wheel{display:none}
