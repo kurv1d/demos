@@ -83,6 +83,8 @@ section{position:relative}
 .nav ul a:hover{color:var(--cream)}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 @media (max-width:860px){.nav ul{display:none}}
+/* На мобілці шапки нема зовсім: дзвінок — через круглу кнопку справа внизу */
+@media (max-width:760px){.nav{display:none}}
 
 /* ---------- Hero ---------- */
 #hero{min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 clamp(40px,8vh,90px);overflow:hidden}
@@ -182,7 +184,11 @@ section{position:relative}
 .ct-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);gap:12px}
 .ct-row span:first-child{color:var(--muted)}
 .ct-row.today{color:#ffc46b}
-.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--ink-3)}
+.map{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--ink-3)}
+/* Маленька кнопка «Маршрут» у правому верхньому куті мапи (зліва там «Відкрити на Картах» від Google) */
+.map-route{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;
+  border-radius:999px;background:var(--cream);color:var(--ink);font:700 15px/1 var(--sans);text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.map-route svg{width:16px;height:16px}
 .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3) invert(.9) hue-rotate(180deg)}
 .ct-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 @media (max-width:860px){.ct-grid{grid-template-columns:1fr}}
@@ -347,13 +353,11 @@ html[data-font="c"] .rv p{font-size:clamp(19px,2vw,25px)}
           <a class="ct-phone" data-c-href="tel" href="#" data-c="phone"></a>
           <p data-c="address"></p>
           <div id="hours" style="margin-top:18px"></div>
-          <div class="ct-btns">
-            <a class="btn btn-main mag" data-c-href="tel" href="#">Подзвонити</a>
-            <a class="btn btn-ghost mag" data-c-href="maps" href="#" target="_blank" rel="noopener">Маршрут</a>
-            <a class="btn btn-ghost mag" data-c-href="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
-          </div>
         </div>
-        <div class="map" id="map"></div>
+        <div class="map" id="map">
+          <a class="map-route" data-c-href="maps" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Маршрут</a>
+        </div>
       </div>
     </div>
   </section>
@@ -473,7 +477,7 @@ $('#hours').innerHTML = CONFIG.hours.map(([d, h], i) =>
 
 // Мапа вантажиться тільки коли до неї доскролили (економить трафік)
 new IntersectionObserver((es, ob) => { if (es[0].isIntersecting) {
-  $('#map').innerHTML = `<iframe src="${CONFIG.mapEmbed}" title="Мапа: ${esc(CONFIG.address)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+  $('#map').insertAdjacentHTML('afterbegin', `<iframe src="${CONFIG.mapEmbed}" title="Мапа: ${esc(CONFIG.address)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`);
   ob.disconnect(); } }, { rootMargin: '400px' }).observe($('#map'));
 
 /* ---------- Середовище: телефон / зменшений рух ---------- */
