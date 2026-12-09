@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Демо: не індексуємо, щоб не конкурувати з майбутнім справжнім сайтом -->
+<meta name="robots" content="noindex, nofollow">
+<title>СТО Matic Car на Бакинській, Київ — ремонт авто, кузов і фарбування, діагностика</title>
+<meta name="description" content="СТО «Matic Car», вул. Бакинська 35А, Київ. Ремонт і ТО будь-яких марок, відновлення після ДТП, малярні роботи, комп'ютерна діагностика, підбір запчастин. 5.0 ★ у Google.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="СТО Matic Car — Бакинська 35А, Київ">
+<meta property="og:description" content="Ремонт будь-яких марок, кузов і фарбування, діагностика. 5.0 ★ · 64 відгуки в Google.">
+<meta property="og:locale" content="uk_UA">
+<meta name="theme-color" content="#0c0d0f">
+<!-- Іконка вкладки: колесо, намальоване прямо в SVG -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23141518'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ff5a1f' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Tektur (змінна ширина й товщина, з кирилицею) — заголовки; Manrope — текст -->
+<link href="https://fonts.googleapis.com/css2?family=Tektur:wdth,wght@75..100,400..900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"СТО Matic Car",
+ "address":{"@type":"PostalAddress","streetAddress":"вулиця Бакинська, 35А","addressLocality":"Київ","postalCode":"04086","addressCountry":"UA"},
+ "telephone":"+380738837739",
+ "openingHours":["Mo-Fr 08:00-19:00","Sa 09:00-17:00","Su 10:00-16:00"],
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"64"},
+ "sameAs":["https://www.instagram.com/matic_car/"]}
+</script>
+<style>
+/* ---------- Токени: графіт + сигнальний помаранчевий ---------- */
+:root{
+  --bg:#0c0d0f; --bg-2:#131417; --bg-3:#1b1d21;
+  --line:rgba(236,234,228,.12);
+  --text:#eceae4; --muted:#a3a7ae;
+  --hot:#ff5a1f; --hot-2:#ffb21f;
+  --display:'Tektur',system-ui,sans-serif; --sans:'Manrope',system-ui,sans-serif;
+  --r:18px; --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px;border-radius:6px}
+.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+.eyebrow{font:700 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--hot)}
+h2{font:800 clamp(38px,6.4vw,96px)/.95 var(--display);font-stretch:80%;letter-spacing:-.01em;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--hot)}
+.lead{color:var(--muted);max-width:56ch;font-size:clamp(17px,1.4vw,19px)}
+section{position:relative}
+
+/* ---------- Кнопки ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;
+  font:800 16px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,color .25s}
+.btn svg{width:18px;height:18px}
+.btn-hot{background:var(--hot);color:#140a05}
+.btn-hot:hover{background:var(--hot-2)}
+.btn-ghost{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--text)}
+
+/* ---------- Шапка (тільки ПК) ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:18px var(--pad);transition:background .3s,backdrop-filter .3s}
+.nav.solid{background:rgba(12,13,15,.75);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px/1 var(--display);letter-spacing:.04em}
+.logo i{width:26px;height:26px;border-radius:50%;border:5px solid var(--hot);box-shadow:inset 0 0 0 4px var(--bg)}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+.nav ul a:hover{color:var(--text)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media (max-width:1000px){.nav ul{display:none}}
+@media (max-width:760px){.nav{display:none}}
+
+/* ---------- Hero ---------- */
+#hero{min-height:100svh;display:grid;align-items:center;overflow:hidden;
+  background:radial-gradient(60% 60% at 75% 45%,rgba(255,90,31,.16),transparent 70%),var(--bg)}
+#wheel{position:absolute;inset:0;width:100%;height:100%}
+.hero-fallback{display:none;position:absolute;right:6vw;top:50%;width:min(46vw,560px);aspect-ratio:1;transform:translateY(-50%)}
+.nogl .hero-fallback{display:block}
+.nogl #wheel{display:none}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:80px;pointer-events:none}
+.hero-in a,.hero-in button{pointer-events:auto}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:22px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);
+  font-size:15px;font-weight:600;backdrop-filter:blur(6px)}
+.chip b{color:var(--hot-2)}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+.dot.off{background:#6b6f76;box-shadow:none}
+.hero-title{font:900 clamp(78px,15vw,230px)/.82 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin-bottom:26px}
+.hero-title .row{display:block;overflow:hidden;padding-bottom:.04em}
+.hero-title .ch{display:inline-block;font-stretch:var(--wd,100%)}
+.hero-title .row:last-child{color:var(--hot)}
+.hero-sub{max-width:34ch;font-size:clamp(18px,1.6vw,21px);color:#d4d2cc;margin-bottom:30px}
+.hero-sub b{color:var(--text)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.scroll-hint{position:absolute;left:var(--pad);bottom:26px;z-index:2;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
+.scroll-hint i{width:2px;height:34px;background:linear-gradient(var(--hot),transparent);animation:hint 1.8s infinite}
+@keyframes hint{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:760px){
+  /* На телефоні колесо зверху, текст знизу */
+  #hero{align-items:end}
+  .hero-in{padding-top:37svh;padding-bottom:40px}
+  .hero-meta{margin-bottom:16px}
+  .hero-title{margin-bottom:18px}
+  .hero-sub{margin-bottom:22px;font-size:17px}
+  .hero-fallback{right:50%;top:24svh;width:78vw;transform:translate(50%,-50%)}
+  .scroll-hint{display:none}
+}
+
+/* ---------- Смуга-протектор ---------- */
+.tread{position:relative;overflow:hidden;border-block:1px solid var(--line);background:var(--bg-2);padding:18px 0}
+.tread-track{display:flex;width:max-content;gap:0;will-change:transform}
+.tread-track span{font:800 clamp(28px,4vw,54px)/1 var(--display);font-stretch:75%;text-transform:uppercase;white-space:nowrap;
+  padding:0 22px;display:flex;align-items:center;gap:44px}
+.tread-track span::after{content:"";width:46px;height:26px;flex:none;
+  background:repeating-linear-gradient(115deg,var(--hot) 0 6px,transparent 6px 13px)}
+.tread-track span:nth-child(even){color:transparent;-webkit-text-stroke:1.2px var(--muted)}
+
+/* ---------- Тахометр ---------- */
+#rev{padding:120px 0}
+.rev-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,80px);align-items:center}
+.gauge{position:relative;width:min(100%,560px);aspect-ratio:1;margin:0 auto}
+.gauge svg{width:100%;height:100%;overflow:visible}
+.gauge .tick{stroke:var(--muted);stroke-width:2}
+.gauge .tick.major{stroke:var(--text);stroke-width:4}
+.gauge .lbl{fill:var(--muted);font:700 22px var(--display);text-anchor:middle;dominant-baseline:middle}
+.gauge .red{stroke:var(--hot);stroke-width:14;fill:none}
+.gauge .ring{stroke:var(--line);stroke-width:2;fill:none}
+.readout{position:absolute;left:50%;top:66%;transform:translate(-50%,-50%);text-align:center}
+.readout b{display:block;font:900 clamp(44px,6vw,76px)/1 var(--display);font-variant-numeric:tabular-nums}
+.readout small{color:var(--muted);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.stats{display:grid;gap:14px;margin-top:34px}
+.stat{display:flex;align-items:baseline;gap:18px;padding:18px 22px;border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);
+  transition:opacity .5s,transform .5s,border-color .5s}
+.js .stat{opacity:.25;transform:translateX(20px)}
+.js .stat.on{opacity:1;transform:none;border-color:rgba(255,90,31,.5)}
+.stat b{font:900 clamp(32px,3.6vw,48px)/1 var(--display);color:var(--hot);min-width:3.2em;font-stretch:85%}
+.stat span{color:#d4d2cc}
+.stat small{display:block;color:var(--muted);font-size:14px}
+/* На ПК картки 2×2, щоб уся закріплена секція влазила в екран */
+@media (min-width:901px){#rev{min-height:100svh;display:grid;align-items:center;padding:90px 0 40px}.stats{grid-template-columns:1fr 1fr}.stat{flex-direction:column;gap:8px}.gauge{width:min(100%,68svh)}}
+@media (max-width:900px){.rev-grid{grid-template-columns:1fr}#rev{padding:90px 0}}
+
+/* ---------- 71 000 → 7 000 ---------- */
+#story{padding:110px 0;background:var(--bg-2);border-block:1px solid var(--line);overflow:hidden}
+.story-old{font:800 clamp(40px,8vw,120px)/1 var(--display);color:var(--muted);position:relative;display:inline-block;font-stretch:80%}
+.story-old::after{content:"";position:absolute;left:-2%;right:-2%;top:52%;height:.09em;background:var(--hot);transform:scaleX(var(--strike,0));transform-origin:left}
+.story-new{font:900 clamp(90px,21vw,320px)/.85 var(--display);color:var(--text);font-variant-numeric:tabular-nums;margin:18px 0 24px;letter-spacing:-.03em}
+.story-new small{font-size:.32em;color:var(--hot);margin-left:.1em}
+.story q{display:block;max-width:60ch;font-size:clamp(18px,1.6vw,22px);color:#d4d2cc;quotes:"«" "»"}
+.story cite{display:block;margin-top:10px;color:var(--muted);font-style:normal;font-size:15px}
+
+/* ---------- Послуги: картки, що складаються стосом ---------- */
+#services{padding:120px 0 60px}
+.svc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:50px}
+.svc-list{position:relative}
+.svc{position:sticky;top:calc(90px + var(--i) * 14px);margin-bottom:28px;min-height:min(62svh,520px);border-radius:28px;
+  background:linear-gradient(140deg,var(--bg-3),var(--bg-2) 60%);border:1px solid var(--line);
+  display:grid;grid-template-columns:auto 1fr auto;gap:clamp(18px,3vw,48px);padding:clamp(26px,4vw,56px);overflow:hidden;transform-origin:50% 0}
+.svc .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;border-radius:inherit}
+.svc-num{font:900 clamp(70px,10vw,150px)/.8 var(--display);font-stretch:75%;color:transparent;-webkit-text-stroke:1.5px var(--hot)}
+.svc h3{font:800 clamp(28px,3.4vw,52px)/1 var(--display);font-stretch:85%;text-transform:uppercase;margin-bottom:16px}
+.svc p{color:#cfccc5;max-width:48ch;margin-bottom:18px}
+.svc ul{list-style:none;display:grid;gap:8px;color:var(--muted)}
+.svc li::before{content:"";display:inline-block;width:14px;height:3px;background:var(--hot);margin-right:12px;vertical-align:middle}
+.svc .price{align-self:start;white-space:nowrap;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:14px}
+.svc-ico{position:absolute;right:-30px;bottom:-30px;width:clamp(160px,22vw,300px);opacity:.08;color:var(--text)}
+.svc-note{color:var(--muted);font-size:15px;margin-top:8px}
+@media (max-width:760px){
+  .svc{grid-template-columns:1fr;top:calc(20px + var(--i) * 10px);min-height:0}
+  .svc .price{justify-self:start}
+  .svc-num{font-size:64px}
+}
+
+/* ---------- Як працюємо: дорога ---------- */
+#how{padding:110px 0}
+.road-wrap{position:relative;margin-top:56px;padding-left:clamp(70px,9vw,130px)}
+.road{position:absolute;left:clamp(22px,3vw,44px);top:0;bottom:0;width:34px;border-radius:17px;background:#202227;overflow:hidden}
+.road::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;transform:translateX(-50%);
+  background:repeating-linear-gradient(var(--muted) 0 18px,transparent 18px 34px);opacity:.5}
+.road-fill{position:absolute;inset:0;background:linear-gradient(var(--hot),var(--hot-2));transform:scaleY(0);transform-origin:top;opacity:.9}
+.road-wheel{position:absolute;left:calc(clamp(22px,3vw,44px) - 9px);top:0;width:52px;height:52px;z-index:2;will-change:transform}
+.step{padding:6px 0 64px;max-width:640px}
+.step:last-child{padding-bottom:10px}
+.step small{color:var(--hot);font:800 14px/1 var(--display);letter-spacing:.14em}
+.step h3{font:800 clamp(26px,3vw,40px)/1.05 var(--display);font-stretch:85%;text-transform:uppercase;margin:10px 0 10px}
+.step p{color:#cfccc5}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:50px}
+.perk{padding:12px 18px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line);font-weight:600}
+.perk::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hot);margin-right:10px;vertical-align:middle}
+.src{color:var(--muted);font-size:14px;margin-top:12px}
+
+/* ---------- Команда ---------- */
+#team{padding:100px 0}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:44px}
+.mate{border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);padding:26px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.mate .ava{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;font:900 28px var(--display);
+  background:conic-gradient(from 200deg,var(--hot),var(--hot-2),var(--hot));color:#140a05}
+.mate.ph .ava{background:var(--bg-3);color:var(--muted);border:1px dashed var(--muted)}
+.mate h3{font:800 24px/1.1 var(--display);margin:18px 0 6px;text-transform:uppercase}
+.mate p{color:var(--muted);font-size:16px}
+
+/* ---------- Відгуки ---------- */
+#reviews{padding:100px 0}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:44px}
+.rv{border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);padding:26px}
+.rv .stars{color:var(--hot-2);letter-spacing:3px;margin-bottom:12px}
+.rv p{color:#dcd9d2}
+.rv footer{margin-top:16px;color:var(--muted);font-size:15px}
+
+/* ---------- Контакти ---------- */
+#contacts{padding:100px 0 120px}
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px;margin-top:44px}
+.ct-box{border-radius:var(--r);background:var(--bg-2);border:1px solid var(--line);padding:clamp(24px,3vw,40px)}
+.ct-phone{display:inline-block;font:900 clamp(34px,4.4vw,60px)/1 var(--display);text-decoration:none;margin:14px 0 14px;font-stretch:85%}
+.ct-phone:hover{color:var(--hot)}
+.ct-addr{color:#d4d2cc}
+.ct-ig{display:inline-block;margin-top:6px;color:var(--muted)}
+.hours{margin-top:24px;border-top:1px solid var(--line)}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours div.today{color:var(--text);font-weight:800}
+.hours div.today span:first-child::after{content:" · сьогодні";color:var(--hot);font-weight:600}
+.map{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--bg-3)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
+.map-route{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;
+  border-radius:999px;background:var(--hot);color:#140a05;font:800 15px/1 var(--sans);text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.map-route svg{width:16px;height:16px}
+@media (max-width:860px){.ct{grid-template-columns:1fr}.map{min-height:340px}}
+
+footer.foot{padding:34px var(--pad) calc(34px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--muted);font-size:15px;
+  display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.foot .demo{color:var(--hot-2)}
+
+/* ---------- Кругла кнопка дзвінка (телефон) ---------- */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:58px;height:58px;border-radius:50%;
+  background:var(--hot);color:#140a05;display:none;place-items:center;box-shadow:0 10px 30px rgba(255,90,31,.4);
+  opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .3s,transform .3s}
+.fab svg{width:24px;height:24px}
+.fab.show{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:760px){.fab{display:grid}}
+
+/* ---------- Курсор (тільки ПК з мишкою) ---------- */
+.cursor{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--hot);border-radius:50%;
+  pointer-events:none;z-index:100;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s}
+.cursor.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(255,90,31,.15)}
+@media (hover:hover) and (pointer:fine){.cursor{opacity:1}}
+
+/* Плавна поява блоків */
+.js .rise{opacity:0;transform:translateY(40px);filter:blur(8px)}
+
+@media (prefers-reduced-motion:reduce){
+  .scroll-hint i{animation:none}
+  .js .rise{opacity:1;transform:none;filter:none}
+  .js .stat{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#hero" aria-label="Matic Car — на початок"><i aria-hidden="true"></i>MATIC CAR</a>
+  <nav aria-label="Основна навігація"><ul>
+    <li><a href="#services">Послуги</a></li>
+    <li><a href="#how">Як працюємо</a></li>
+    <li><a href="#reviews">Відгуки</a></li>
+    <li><a href="#contacts">Контакти</a></li>
+  </ul></nav>
+  <a class="btn btn-hot mag" data-c-href="tel" href="#" data-c="phone"></a>
+</header>
+
+<main>
+<!-- HERO: 3D-колесо на Three.js -->
+<section id="hero" aria-label="Головна">
+  <canvas id="wheel" aria-hidden="true"></canvas>
+  <!-- Фолбек, якщо WebGL недоступний: просте SVG-колесо -->
+  <svg class="hero-fallback" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="96" fill="#111"/><circle cx="100" cy="100" r="96" fill="none" stroke="#222" stroke-width="10" stroke-dasharray="6 6"/>
+    <circle cx="100" cy="100" r="64" fill="#2b2e33"/><circle cx="100" cy="100" r="64" fill="none" stroke="#ff5a1f" stroke-width="3"/>
+    <g stroke="#8a9099" stroke-width="9" stroke-linecap="round"><path d="M100 100V42M100 100l55 18M100 100l34 47M100 100l-34 47M100 100l-55 18"/></g>
+    <circle cx="100" cy="100" r="13" fill="#ff5a1f"/>
+  </svg>
+  <div class="wrap hero-in">
+    <div class="hero-meta">
+      <span class="chip"><b>★ <span data-c="rating"></span></b> · <span data-c="reviewsCount"></span> відгуки в Google</span>
+      <span class="chip"><i class="dot" id="openDot"></i><span id="openTxt">—</span></span>
+    </div>
+    <h1 class="hero-title" aria-label="Matic Car — СТО у Києві"><span class="row" aria-hidden="true">Matic</span><span class="row" aria-hidden="true">Car</span></h1>
+    <p class="hero-sub" data-c-html="heroSub"></p>
+    <div class="hero-cta">
+      <a class="btn btn-hot mag" data-c-href="tel" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Записатися на огляд</a>
+      <a class="btn btn-ghost mag" href="#services">Що ремонтуємо</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><i></i>Крути — колесо поїде</div>
+</section>
+
+<!-- Біжуча смуга з «протектором» -->
+<div class="tread" aria-hidden="true"><div class="tread-track" id="treadTrack"></div></div>
+
+<!-- Тахометр: стрілка набирає оберти під скрол -->
+<section id="rev" aria-labelledby="rev-h">
+  <div class="wrap rev-grid">
+    <div class="gauge">
+      <svg viewBox="0 0 400 400" id="gaugeSvg" aria-hidden="true">
+        <circle class="ring" cx="200" cy="200" r="190"/>
+        <g id="ticks"></g>
+        <path class="red" id="redArc"/>
+        <g id="needle"><polygon points="196,212 204,212 201,40 199,40" fill="#ff5a1f"/><circle cx="200" cy="200" r="16" fill="#1b1d21" stroke="#ff5a1f" stroke-width="3"/></g>
+      </svg>
+      <div class="readout"><b id="rpm">0.0</b><small>×1000 об/хв</small></div>
+    </div>
+    <div>
+      <p class="eyebrow">Цифри без прикрас</p>
+      <h2 id="rev-h" style="margin-top:14px">Розганяємось <em>чесно</em></h2>
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Історія з відгуку: 71 000 → 7 000 -->
+<section id="story" class="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <p class="eyebrow" id="story-h">Реальна історія з відгуків</p>
+    <div style="margin-top:22px"><span class="story-old" id="storyOld">71 000 ₴</span></div>
+    <div class="story-new"><span id="storyNum">71 000</span><small>₴</small></div>
+    <q data-c="storyQuote"></q>
+    <cite data-c="storyAuthor"></cite>
+  </div>
+</section>
+
+<!-- Послуги -->
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="svc-head rise">
+      <div><p class="eyebrow">Послуги</p><h2 id="svc-h" style="margin-top:14px">Що <em>робимо</em></h2></div>
+      <p class="lead">Будь-які марки. Спершу огляд і пояснення, потім ремонт — тільки того, що справді треба.</p>
+    </div>
+    <div class="svc-list" id="svcList"></div>
+    <p class="svc-note">* Ціни — демо-заглушки. Точні суми додамо разом з вами.</p>
+  </div>
+</section>
+
+<!-- Як працюємо -->
+<section id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="eyebrow rise">Як це працює</p>
+    <h2 id="how-h" class="rise" style="margin-top:14px">Від дзвінка <em>до ключів</em></h2>
+    <div class="road-wrap" id="roadWrap">
+      <div class="road" aria-hidden="true"><div class="road-fill" id="roadFill"></div></div>
+      <svg class="road-wheel" id="roadWheel" viewBox="0 0 52 52" aria-hidden="true">
+        <circle cx="26" cy="26" r="24" fill="#111" stroke="#ff5a1f" stroke-width="3"/>
+        <circle cx="26" cy="26" r="13" fill="#2b2e33"/>
+        <path d="M26 26V14M26 26l11 4M26 26l7 10M26 26l-7 10M26 26l-11 4" stroke="#a3a7ae" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="26" cy="26" r="4" fill="#ff5a1f"/>
+      </svg>
+      <div id="steps"></div>
+    </div>
+    <div class="perks" id="perks"></div>
+    <p class="src">Ці дрібниці — з відгуків клієнтів у Google.</p>
+  </div>
+</section>
+
+<!-- Команда -->
+<section id="team" aria-labelledby="team-h">
+  <div class="wrap">
+    <p class="eyebrow rise">Хто приймає авто</p>
+    <h2 id="team-h" class="rise" style="margin-top:14px">Люди, <em>не конвеєр</em></h2>
+    <div class="team" id="team-list"></div>
+  </div>
+</section>
+
+<!-- Відгуки -->
+<section id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <p class="eyebrow rise">З відгуків Google</p>
+    <h2 id="rv-h" class="rise" style="margin-top:14px"><span data-c="rating"></span> із 5 — <em><span data-c="reviewsCount"></span> відгуки</em></h2>
+    <div class="revs" id="revs"></div>
+  </div>
+</section>
+
+<!-- Контакти -->
+<section id="contacts" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow rise">Контакти</p>
+    <h2 id="ct-h" class="rise" style="margin-top:14px">Заїжджайте <em>на Бакинську</em></h2>
+    <div class="ct">
+      <div class="ct-box">
+        <p class="eyebrow">Запис по телефону</p>
+        <a class="ct-phone" data-c-href="tel" href="#" data-c="phone"></a>
+        <p class="ct-addr" data-c="address"></p>
+        <a class="ct-ig" data-c-href="instagram" href="#" target="_blank" rel="noopener" data-c="igHandle"></a>
+        <div class="hours" id="hours"></div>
+      </div>
+      <div class="map" id="map">
+        <a class="map-route" data-c-href="maps" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Маршрут</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span data-c="name"></span> · <span data-c="address"></span></span>
+  <span class="demo" data-c="demoNote"></span>
+</footer>
+
+<a class="fab" id="fab" data-c-href="tel" href="#" aria-label="Подзвонити в СТО">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+</a>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+<script>
+/* ================= CONFIG: усі дані бізнесу тут ================= */
+const CONFIG = {
+  name: 'СТО Matic Car',
+  heroSub: 'СТО на Бакинській. <b>Ремонт будь-яких марок, кузов і фарбування після ДТП, комп’ютерна діагностика.</b> Пояснюємо, що треба зараз, а що може почекати.',
+  rating: '5.0', reviewsCount: 64,
+  phone: '073 883 7739', tel: 'tel:+380738837739',
+  instagram: 'https://www.instagram.com/matic_car/', igHandle: 'Instagram @matic_car',
+  address: 'вул. Бакинська, 35А, Київ',
+  maps: 'https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%A2%D0%9E+Matic+Car&query_place_id=ChIJlfRu0R3N1EAR3b5NmYzIWso',
+  mapEmbed: 'https://www.google.com/maps?q=' + encodeURIComponent('вулиця Бакинська, 35А, Київ') + '&z=16&output=embed',
+  // Графік з картки Google (порядок Пн…Нд)
+  hours: [
+    {d:'Пн', o:8, c:19}, {d:'Вт', o:8, c:19}, {d:'Ср', o:8, c:19}, {d:'Чт', o:8, c:19},
+    {d:'Пт', o:8, c:19}, {d:'Сб', o:9, c:17}, {d:'Нд', o:10, c:16}
+  ],
+  marquee: ['Діагностика', 'Ходова', 'Кузов', 'Фарбування', 'ТО', 'Запчастини', 'Авто зі США'],
+  stats: [
+    {v:'5.0', t:'рейтинг у Google', s:'середня оцінка на картці'},
+    {v:'64', t:'відгуки', s:'і власник відповідає на кожен'},
+    {v:'<1 дня', t:'ТО + ремонт', s:'з відгуку клієнтки'},
+    {v:'Будь-які', t:'марки авто', s:'від щоденного авто до Mercedes GLC'}
+  ],
+  storyFrom: 71000, storyTo: 7000,
+  storyQuote: 'Ойлер нарахував 71 тисячу на ремонт. Звернулись у Matic Car — виявилось, що більшу половину робити не треба, решту відремонтували за 7 тисяч.',
+  storyAuthor: '— Надія Л., відгук у Google (скорочено)',
+  services: [
+    {t:'ТО і ремонт', p:'Планове ТО, ходова, гальма — для будь-яких марок.', l:['Масло, фільтри, рідини','Ходова й підвіска','Колодки, диски, гальмівна рідина'], ico:'wrench'},
+    {t:'Після ДТП', p:'Відновлюємо кузов після аварії: оцінка, ремонт, заміна елементів.', l:['Огляд і оцінка пошкоджень','Кузовний ремонт','Підбір деталей'], ico:'car'},
+    {t:'Малярні роботи', p:'Фарбування окремих елементів і повне — щоб не було видно, де ремонтували.', l:['Локальне фарбування','Повне фарбування','Підготовка поверхні'], ico:'spray'},
+    {t:'Діагностика', p:'Комп’ютерна діагностика: знаходимо реальну причину, а не міняємо все підряд.', l:['Зчитування помилок','Пояснюємо простими словами','Кажемо, що може почекати'], ico:'chip'},
+    {t:'Запчастини', p:'Самі підберемо й замовимо. Оригінал чи аналог — вирішуємо разом, під ваш бюджет.', l:['Підбір по VIN','Замовлення й доставка','Варіанти по ціні'], ico:'gear'},
+    {t:'Авто зі США', p:'Під ключ: лакофарбові роботи, ходова, допомога з постановкою на облік.', l:['Кузов і фарбування','Ходова','Супровід до обліку'], ico:'flag'}
+  ],
+  steps: [
+    {t:'Дзвоните', p:'Кажете, що турбує, — домовляємось про час. Бувало, приймали авто і в неробочий час.'},
+    {t:'Огляд і діагностика', p:'Показуємо, що реально зламано, а що в нормі. Без «заодно поміняємо все».'},
+    {t:'Ціну погоджуємо разом', p:'Деталі обираємо разом — щоб було комфортно і по ціні, і по якості.'},
+    {t:'Забираєте авто', p:'Типове ТО з ремонтом — бувало, менше ніж за день.'}
+  ],
+  perks: ['Кава, поки чекаєте', 'Можуть підкинути до метро', 'Самі підберуть запчастини', 'Адекватні ціни'],
+  team: [
+    {n:'Артем', r:'Приймає авто, підбирає запчастини, вирішує всі питання — його найчастіше дякують у відгуках.', real:true},
+    {n:'Кузовник', r:'Фото й ім’я майстра — додамо з вами.'},
+    {n:'Маляр', r:'Фото й ім’я майстра — додамо з вами.'},
+    {n:'Діагност', r:'Фото й ім’я майстра — додамо з вами.'}
+  ],
+  reviews: [
+    {a:'Kate P.', t:'Хлопці чітко пояснили, які проблеми важливі. Не нав’язують зайве, деталі обирали разом. ТО й ремонт — менше ніж за день, ще й підкинули до метро.'},
+    {a:'Dmitriy K.', t:'Робив машину зі Штатів під ключ: лакофарба + ходова. Окреме дякую Артему — вирішив усі питання: ремонт, облік, запчастини. Одне з кращих СТО.'},
+    {a:'Михайло Н.', t:'Mercedes-Benz GLC 300: планове ТО, колодки й гальмівна рідина. Дякую Артему, що прийняли авто в неробочий час.'},
+    {a:'Клієнт з Google', t:'Гарний сервіс, адекватні ціни. Дуже зручно, що сервіс сам підбирає й замовляє запчастини. Швидко відремонтували.'}
+  ],
+  demoNote: 'Демо-концепт сайту для СТО «Matic Car». Не є офіційним сайтом.'
+};
+
+/* ================= Рендер контенту з CONFIG ================= */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$$('[data-c]').forEach(el => el.textContent = CONFIG[el.dataset.c]);
+$$('[data-c-html]').forEach(el => el.innerHTML = CONFIG[el.dataset.cHtml]);
+$$('[data-c-href]').forEach(el => el.href = CONFIG[el.dataset.cHref]);
+
+// Букви заголовка — окремі span, щоб анімувати кожну
+$$('.hero-title .row').forEach(r => r.innerHTML = [...r.textContent].map(c => `<span class="ch">${c}</span>`).join(''));
+
+// Біжуча смуга: дублюємо слова двічі, щоб зациклити без шва
+$('#treadTrack').innerHTML = [...CONFIG.marquee, ...CONFIG.marquee, ...CONFIG.marquee].map(w => `<span>${esc(w)}</span>`).join('');
+
+$('#stats').innerHTML = CONFIG.stats.map(s => `<div class="stat"><b>${esc(s.v)}</b><span>${esc(s.t)}<small>${esc(s.s)}</small></span></div>`).join('');
+
+// Іконки послуг — прості лінійні SVG
+const ICONS = {
+  wrench:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+  car:'<path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v5h-3v-2H6v2H3z"/><circle cx="7.5" cy="13.5" r="1.2"/><circle cx="16.5" cy="13.5" r="1.2"/>',
+  spray:'<path d="M9 9h6v12H9zM11 9V5h2v4M15 5h2M15 3l2-1M15 7l2 1"/>',
+  chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+  gear:'<circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+  flag:'<path d="M5 21V4M5 4h13l-2 4 2 4H5"/>'
+};
+$('#svcList').innerHTML = CONFIG.services.map((s, i) => `
+  <article class="svc" style="--i:${i}">
+    <div class="svc-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</div>
+    <div><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p><ul>${s.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <span class="price">ціна — після огляду*</span>
+    <svg class="svc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${ICONS[s.ico]}</svg>
+    <div class="shade"></div>
+  </article>`).join('');
+
+$('#steps').innerHTML = CONFIG.steps.map((s, i) => `<div class="step rise"><small>КРОК ${i + 1}</small><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p></div>`).join('');
+$('#perks').innerHTML = CONFIG.perks.map(p => `<span class="perk rise">${esc(p)}</span>`).join('');
+$('#team-list').innerHTML = CONFIG.team.map(m => `<div class="mate rise ${m.real ? '' : 'ph'}"><div class="ava">${m.real ? esc(m.n[0]) : '?'}</div><div><h3>${esc(m.n)}</h3><p>${esc(m.r)}</p></div></div>`).join('');
+$('#revs').innerHTML = CONFIG.reviews.map(r => `<blockquote class="rv rise"><div class="stars" aria-label="5 зірок">★★★★★</div><p>${esc(r.t)}</p><footer>${esc(r.a)} · з відгуків Google</footer></blockquote>`).join('');
+
+// Графік + «відчинено зараз» (за київським часом)
+const kyivNow = () => { const p = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Kyiv', weekday:'short', hour:'numeric', minute:'numeric', hour12:false}).formatToParts(new Date());
+  const g = t => p.find(x => x.type === t).value; return { day: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(g('weekday')), h: +g('hour') + g('minute') / 60 }; };
+const now = kyivNow();
+$('#hours').innerHTML = CONFIG.hours.map((h, i) => `<div class="${i === now.day ? 'today' : ''}"><span>${h.d}</span><span>${String(h.o).padStart(2,'0')}:00–${h.c}:00</span></div>`).join('');
+{ const t = CONFIG.hours[now.day], open = now.h >= t.o && now.h < t.c;
+  $('#openTxt').textContent = open ? `Відчинено до ${t.c}:00` : `Зачинено · відкриємось о ${String(CONFIG.hours[(now.h >= t.c ? now.day + 1 : now.day) % 7].o).padStart(2,'0')}:00`;
+  $('#openDot').classList.toggle('off', !open); }
+
+// Мапа вантажиться тільки коли до неї доскролили
+new IntersectionObserver((es, ob) => { if (es[0].isIntersecting) {
+  $('#map').insertAdjacentHTML('afterbegin', `<iframe src="${CONFIG.mapEmbed}" title="Мапа: ${esc(CONFIG.address)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`);
+  ob.disconnect(); } }, { rootMargin: '400px' }).observe($('#map'));
+
+/* ================= Тахометр: шкала ================= */
+const C = 200, deg = v => (135 + v / 8 * 270) * Math.PI / 180;   // кут для значення 0…8
+const pt = (v, r) => [C + r * Math.cos(deg(v)), C + r * Math.sin(deg(v))];
+let ticks = '';
+for (let v = 0; v <= 8; v += .5) {
+  const major = v % 1 === 0, [x1, y1] = pt(v, 178), [x2, y2] = pt(v, major ? 150 : 162);
+  ticks += `<line class="tick ${major ? 'major' : ''}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+  if (major) { const [lx, ly] = pt(v, 124); ticks += `<text class="lbl" x="${lx}" y="${ly}">${v}</text>`; }
+}
+$('#ticks').innerHTML = ticks;
+{ const [ax, ay] = pt(6.5, 170), [bx, by] = pt(8, 170); $('#redArc').setAttribute('d', `M${ax} ${ay} A170 170 0 0 1 ${bx} ${by}`); }
+
+/* ================= Анімації ================= */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const desktop = matchMedia('(min-width: 761px)').matches;
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+window.MC = { heroP: 0, spinBoost: 0, reduce, desktop };   // спільний стан для 3D-скрипта
+
+const setNeedle = p => {   // p 0…1 → стрілка, цифри, підсвітка карток
+  const v = Math.min(p * 7.4, 7.4) + (p > .86 && !reduce ? Math.sin(performance.now() / 40) * .06 : 0);
+  gsap.set('#needle', { rotation: -135 + v * 33.75, svgOrigin: '200 200' });
+  $('#rpm').textContent = v.toFixed(1);
+  $$('.stat').forEach((s, i) => s.classList.toggle('on', p > .18 + i * .2));
+};
+
+if (window.gsap && !reduce) {
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Плавний скрол тільки на ПК
+  if (desktop) {
+    const lenis = new Lenis({ lerp: .1 });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'); if (id.length > 1) { e.preventDefault(); lenis.scrollTo(id, { offset: -70 }); } }));
+    lenis.on('scroll', ({ velocity }) => MC.spinBoost = velocity);
+  } else {
+    let lastY = scrollY; addEventListener('scroll', () => { MC.spinBoost = (scrollY - lastY) * .6; lastY = scrollY; }, { passive: true });
+  }
+
+  // Інтро: букви вилітають і «розширюються» (вісь ширини шрифту 75% → 100%)
+  const intro = () => gsap.timeline()
+    .fromTo('.hero-title .ch', { yPercent: 110, '--wd': '75%' }, { yPercent: 0, '--wd': '100%', duration: 1.1, ease: 'power4.out', stagger: .05 })
+    .from('.hero-meta > *, .hero-sub, .hero-cta > *', { y: 24, opacity: 0, filter: 'blur(8px)', duration: .8, stagger: .08, ease: 'power3.out' }, '-=.7');
+  Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]).then(intro);
+
+  // Прогрес скролу hero → для колеса
+  ScrollTrigger.create({ trigger: '#hero', start: 'top top', end: 'bottom top', onUpdate: s => MC.heroP = s.progress });
+
+  // Протектор їде під скрол
+  gsap.to('#treadTrack', { xPercent: -33.333, ease: 'none', scrollTrigger: { trigger: '.tread', start: 'top bottom', end: 'bottom top', scrub: .6 } });
+
+  // Тахометр: на ПК секція закріплюється, на телефоні — просто скраб
+  ScrollTrigger.create(desktop
+    ? { trigger: '#rev', start: 'top top', end: '+=1300', pin: true, scrub: true, onUpdate: s => setNeedle(s.progress) }
+    : { trigger: '#rev', start: 'top 75%', end: 'bottom 55%', scrub: true, onUpdate: s => setNeedle(s.progress) });
+
+  // 71 000 → 7 000: закреслюємо і «скручуємо» число
+  const n = { v: CONFIG.storyFrom };
+  gsap.timeline({ scrollTrigger: { trigger: '#story', start: 'top 70%', end: 'center 45%', scrub: .5 } })
+    .to('#storyOld', { '--strike': 1, duration: .3 })
+    .to(n, { v: CONFIG.storyTo, duration: .7, ease: 'power2.out', onUpdate: () => $('#storyNum').textContent = (Math.round(n.v / 100) * 100).toLocaleString('uk-UA') });
+
+  // Послуги: попередня картка відходить назад, коли наїжджає наступна
+  const cards = $$('.svc');
+  cards.forEach((c, i) => { if (!cards[i + 1]) return;
+    gsap.to(c, { scale: .93, ease: 'none', scrollTrigger: { trigger: cards[i + 1], start: 'top 85%', end: 'top 25%', scrub: true } });
+    gsap.to(c.querySelector('.shade'), { opacity: .55, ease: 'none', scrollTrigger: { trigger: cards[i + 1], start: 'top 85%', end: 'top 25%', scrub: true } }); });
+
+  // Дорога: заливка + колесо котиться вниз
+  ScrollTrigger.create({ trigger: '#roadWrap', start: 'top 70%', end: 'bottom 60%', scrub: .4, onUpdate: s => {
+    const h = $('#roadWrap').offsetHeight - 52;
+    gsap.set('#roadFill', { scaleY: s.progress });
+    gsap.set('#roadWheel', { y: s.progress * h, rotation: s.progress * h / (Math.PI * 52) * 360 }); } });
+
+  // Плавна поява з розмиттям
+  $$('.rise').forEach(el => gsap.to(el, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } }));
+} else {
+  setNeedle(1); $('#storyNum').textContent = CONFIG.storyTo.toLocaleString('uk-UA'); $('#storyOld').style.setProperty('--strike', 1);
+}
+
+// Шапка темніє, кругла кнопка дзвінка з'являється після hero і ховається біля контактів
+let nearContacts = false; const seen = new Set();
+const onScroll = () => { $('#nav').classList.toggle('solid', scrollY > 60);
+  $('#fab').classList.toggle('show', scrollY > innerHeight * .6 && !nearContacts); };
+new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); nearContacts = seen.size > 0; onScroll(); })
+  .observe($('#contacts .ct-box'));
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+// Курсор і «магнітні» кнопки — тільки на ПК з мишкою
+if (fine && !reduce && window.gsap) {
+  const cur = $('#cursor'), mx = gsap.quickTo(cur, 'x', { duration: .25 }), my = gsap.quickTo(cur, 'y', { duration: .25 });
+  addEventListener('pointermove', e => { mx(e.clientX); my(e.clientY); MC.mouse = [e.clientX / innerWidth - .5, e.clientY / innerHeight - .5]; });
+  $$('a, button').forEach(el => { el.addEventListener('pointerenter', () => cur.classList.add('big')); el.addEventListener('pointerleave', () => cur.classList.remove('big')); });
+  $$('.mag').forEach(b => { b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect();
+      gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * .25, y: (e.clientY - r.top - r.height / 2) * .35, duration: .3 }); });
+    b.addEventListener('pointerleave', () => gsap.to(b, { x: 0, y: 0, duration: .5, ease: 'elastic.out(1,.4)' })); });
+}
+</script>
+
+<!-- ================= 3D-колесо (Three.js) ================= -->
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('wheel'), hero = document.getElementById('hero');
+const MC = window.MC || { heroP: 0, spinBoost: 0 };
+const mobile = !MC.desktop;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: !mobile, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { document.documentElement.classList.add('nogl'); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, mobile ? 1.5 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, 1, .1, 50);
+camera.position.set(0, 0, 7.2);
+
+// Освітлення: «студійне» відображення для металу + помаранчевий контровий світ
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), .04).texture;
+const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(-3, 4, 5); scene.add(key);
+const rim = new THREE.DirectionalLight(0xff5a1f, 5); rim.position.set(4, -2, -1); scene.add(rim);
+
+const seg = mobile ? 64 : 120;
+const rubber = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: .88, metalness: 0 });
+const chrome = new THREE.MeshStandardMaterial({ color: 0xd9dce0, roughness: .18, metalness: 1 });
+const gun = new THREE.MeshStandardMaterial({ color: 0x2c2f34, roughness: .32, metalness: .9 });
+const disc = new THREE.MeshStandardMaterial({ color: 0x6d7178, roughness: .45, metalness: .9 });
+const hot = new THREE.MeshStandardMaterial({ color: 0xff5a1f, roughness: .35, metalness: .3, emissive: 0x401000 });
+
+const rig = new THREE.Group();            // нахил і рух (не крутиться)
+const spin = new THREE.Group();           // все, що обертається разом з колесом
+rig.add(spin); scene.add(rig);
+
+// Шина: профіль-«бублик», обернутий навколо осі (LatheGeometry)
+const prof = [[.70,-.27],[.82,-.31],[.93,-.31],[.995,-.25],[1.01,-.12],[1.01,.12],[.995,.25],[.93,.31],[.82,.31],[.70,.27]].map(p => new THREE.Vector2(p[0], p[1]));
+const tireGeo = new THREE.LatheGeometry(prof, seg); tireGeo.rotateX(Math.PI / 2);
+spin.add(new THREE.Mesh(tireGeo, rubber));
+
+// Протектор: блоки «ялинкою» через InstancedMesh (одна відмальовка на сотню блоків)
+const per = mobile ? 40 : 64;
+const blocks = new THREE.InstancedMesh(new THREE.BoxGeometry(.05, .1, .2), rubber, per * 2);
+const d = new THREE.Object3D(); d.rotation.order = 'ZXY';
+for (let i = 0; i < per; i++) for (let s = 0; s < 2; s++) {
+  const a = (i + s * .5) / per * Math.PI * 2;
+  d.position.set(Math.cos(a) * 1.025, Math.sin(a) * 1.025, s ? .12 : -.12);
+  d.rotation.set(s ? .45 : -.45, 0, a); d.updateMatrix(); blocks.setMatrixAt(i * 2 + s, d.matrix);
+}
+spin.add(blocks);
+
+// Помаранчева смужка на боковині
+const stripe = new THREE.Mesh(new THREE.RingGeometry(.86, .875, seg), hot); stripe.position.z = .312; spin.add(stripe);
+
+// Диск: обідок, полка, 5 подвійних спиць, маточина, гайки
+const barrel = new THREE.Mesh(new THREE.CylinderGeometry(.70, .70, .5, seg, 1, true), gun); barrel.rotation.x = Math.PI / 2; spin.add(barrel);
+const lip = new THREE.Mesh(new THREE.TorusGeometry(.69, .03, 12, seg), chrome); lip.position.z = .25; spin.add(lip);
+const spokeGeo = new THREE.BoxGeometry(.56, .075, .07);
+for (let i = 0; i < 5; i++) for (const off of [-.11, .11]) {
+  const a = i / 5 * Math.PI * 2 + off, sp = new THREE.Mesh(spokeGeo, chrome);
+  sp.position.set(Math.cos(a) * .42, Math.sin(a) * .42, .2); sp.rotation.z = a + off * -.6; spin.add(sp);
+}
+const hub = new THREE.Mesh(new THREE.CylinderGeometry(.17, .2, .14, 40), gun); hub.rotation.x = Math.PI / 2; hub.position.z = .2; spin.add(hub);
+const cap = new THREE.Mesh(new THREE.CylinderGeometry(.075, .075, .03, 32), hot); cap.rotation.x = Math.PI / 2; cap.position.z = .285; spin.add(cap);
+for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2 + Math.PI / 5, nut = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, .05, 6), chrome);
+  nut.rotation.x = Math.PI / 2; nut.position.set(Math.cos(a) * .12, Math.sin(a) * .12, .28); spin.add(nut); }
+const brake = new THREE.Mesh(new THREE.CylinderGeometry(.54, .54, .035, seg), disc); brake.rotation.x = Math.PI / 2; brake.position.z = .02; spin.add(brake);
+
+// Супорт не крутиться — він на «rig»
+const caliper = new THREE.Mesh(new THREE.TorusGeometry(.49, .075, 12, 24, .95), hot);
+caliper.position.z = .1; caliper.rotation.z = .25; rig.add(caliper);
+
+// Розміри й положення під ширину екрана
+const layout = () => {
+  const w = hero.clientWidth, h = hero.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  // Скільки «одиниць світу» по ширині видно на глибині колеса
+  const visH = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.z, visW = visH * camera.aspect;
+  if (w > 760) { base.x = visW * .25; base.y = 0; base.s = Math.min(visH * .32, visW * .19); }
+  else {   // на телефоні рахуємо від висоти екрана, а не всього hero
+    const vh = innerHeight / h * visH; base.x = 0; base.y = visH / 2 - vh * .2; base.s = Math.min(visW * .34, vh * .15); }
+};
+const base = { x: 0, y: 0, s: 1 };
+layout(); addEventListener('resize', layout);
+
+// Інтро: колесо закочується справа
+const intro = { t: MC.reduce ? 1 : 0 };
+if (window.gsap && !MC.reduce) gsap.to(intro, { t: 1, duration: 2, ease: 'power3.out', delay: .2 });
+
+let visible = true, running = true, ang = 0, vel = 0, tilt = [0, 0], last = performance.now();
+new IntersectionObserver(es => { visible = es[0].isIntersecting; kick(); }).observe(hero);
+document.addEventListener('visibilitychange', () => { running = !document.hidden; kick(); });
+
+function frame(now) {
+  const dt = Math.min((now - last) / 1000, .05); last = now;
+  const p = MC.heroP, it = intro.t;
+  // Оберти: базовий «холостий хід» + швидкість скролу + інтро
+  vel += ((MC.spinBoost || 0) * .02 - vel) * .08;
+  ang -= MC.reduce ? 0 : (.35 + Math.abs(vel) * 1.4 + (1 - it) * 9) * dt;
+  spin.rotation.z = ang;
+  // Нахил за мишкою (тільки ПК)
+  const m = MC.mouse || [0, 0]; tilt[0] += (m[1] * .3 - tilt[0]) * .05; tilt[1] += (m[0] * .45 - tilt[1]) * .05;
+  // Скрол hero: колесо повертається боком (видно протектор) і від'їжджає
+  rig.rotation.x = -.12 + tilt[0];
+  rig.rotation.y = -.42 + tilt[1] + p * 1.15;
+  rig.position.set(base.x + (1 - it) * 6 - p * base.x * .6, base.y - p * .8, 0);
+  rig.scale.setScalar(base.s * (1 + p * .35));
+  renderer.render(scene, camera);
+  if (visible && running && !MC.reduce) requestAnimationFrame(frame); else loopOn = false;
+}
+let loopOn = false;
+function kick() { if (!loopOn && visible && running) { loopOn = true; last = performance.now(); requestAnimationFrame(frame); } }
+kick();
+if (MC.reduce) renderer.render(scene, camera);   // один статичний кадр
+</script>
+<!-- Якщо модулі не завантажились (нема мережі / старий браузер) — показуємо SVG-колесо -->
+<script>
+window.addEventListener('error', e => { if (/three|module/i.test(e.filename || '')) document.documentElement.classList.add('nogl'); }, true);
+setTimeout(() => { if (document.getElementById('wheel').width <= 300) document.documentElement.classList.add('nogl'); }, 6000);
+</script>
+</body>
+</html>
