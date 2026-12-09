@@ -27,3 +27,9 @@
 - 🔍 Нема: og:image, месенджерів у контактах, шапки з назвою на телефоні
 - 🧭 Вирішили: план виправлень фазами — баги → правда в текстах → owner layer (?clean) → og.png/відео/кнопки; після фаз 1–3 QA 4 агентами
 - ➡️ Далі: Фаза 1
+
+### 2026-12-09 (інструменти)
+- 🧭 Вирішили поставити: Node.js LTS, Git, Playwright (chromium + webkit), ffmpeg, Chrome + Claude in Chrome
+- 🧭 Далі за бажанням: Lighthouse CLI, GitHub CLI (gh), Claude desktop app, UI UX Pro Max, VS Code (Live Preview, Code Spell Checker + Ukrainian, Prettier), Playwright MCP
+- 🧭 Без встановлення: chrome://inspect для тесту на живому Android; Spline, Figma, Unsplash/Pexels
+- ➡️ Далі: після встановлення — Claude Code перевіряє, що все працює
